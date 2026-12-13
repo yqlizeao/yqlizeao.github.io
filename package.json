@@ -27,6 +27,15 @@
   "overrides": {
     "sharp": "^0.35.5",
     "braces": "^3.0.3",
-    "chokidar": "^4.0.3"
+    "chokidar": "^4.0.3",
+    "cross-spawn": "^7.1.1",
+    "dompurify": "^3.5.0",
+    "undici": "^7.30.1",
+    "ws": "^8.23.0",
+    "stylus": "^0.64.0",
+    "glob": {
+      ".": "^14.0.6",
+      "minimatch": "^11.0.8"
+    }
   }
 }
